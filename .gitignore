@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+output/*
+!output/.gitkeep
+
+*.docx
+!input/sample.docx
+
+.vscode/
+.idea/
+
+.env
